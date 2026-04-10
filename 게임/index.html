@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사과게임 - 프리미엄 텐 메이커</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header: Score & Timer -->
+        <header class="glass-panel">
+            <div class="stat-box">
+                <span class="label">SCORE</span>
+                <span class="value" id="score-display">0</span>
+            </div>
+            <div class="title-box">
+                <h1>APPLE GAME</h1>
+                <p>드래그해서 합이 10이 되는 과일을 찾으세요!</p>
+            </div>
+            <div class="stat-box">
+                <span class="label">TIMER</span>
+                <span class="value timer-value" id="timer-display">120</span>
+            </div>
+        </header>
+
+        <!-- Main Game Board -->
+        <main class="board-container">
+            <div id="game-board">
+                <!-- 사과 블록이 JS를 통해 생성될 위치 -->
+            </div>
+            <!-- Selection Overlay (마우스 드래그 중 박스) -->
+            <div id="selection-box"></div>
+        </main>
+
+        <!-- Game Over Modal -->
+        <div id="game-over-modal" class="modal hidden">
+            <div class="modal-content glass-panel">
+                <h2>TIME'S UP!</h2>
+                <div class="final-score-area">
+                    <p>Total Score</p>
+                    <h3 id="final-score">0</h3>
+                </div>
+                <div class="btn-group">
+                    <button id="revive-btn" class="glow-btn revive-btn" style="background: linear-gradient(135deg, #f59e0b, #d97706);">광고 보고 부활 📺</button>
+                    <button id="restart-btn" class="glow-btn">다시 시작하기</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
